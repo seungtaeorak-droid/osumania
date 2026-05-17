@@ -1,0 +1,71 @@
+{
+  "name": "sdvx-db-bundle",
+  "createdAt": "2026-05-17",
+  "source": "songsv1.3.6.json",
+  "filteredSource": "songsv1.3.6_lv17plus.json",
+  "filteredSourceSha256": "dd06189576d6a41ace22c7569a2adaa3fbd890eda480759779e5b50355e936cb",
+  "originalSongs": 2279,
+  "lv17PlusSongs": 1581,
+  "files": [
+    {
+      "filename": "README.md",
+      "sizeBytes": 810,
+      "sha256": "f56da045058e1ccfcf6762f8ce499f9ef60aaaa270ed4992338f5a6f4cbba9fe"
+    },
+    {
+      "filename": "sdvx_level_index_17.0-20.9.json",
+      "sizeBytes": 894884,
+      "sha256": "43afc5a0cd2a8d5d56a0770750e67b189a6e80d7ce68bddb7462c34f50e67ef0"
+    },
+    {
+      "filename": "sdvx_level_index_17.0-20.9.min.json",
+      "sizeBytes": 664234,
+      "sha256": "7945af8b4146e2b90d4e8012d0c187531f2abbec03bb1f925d8fd6a8cb046f24"
+    },
+    {
+      "filename": "sdvx_level_index_18.0-20.9.json",
+      "sizeBytes": 489039,
+      "sha256": "c90a3e756b7c99ddcabe2df9d1276fcba2fc0a18d2d90b9cfaae1be0b9a64bb4"
+    },
+    {
+      "filename": "sdvx_level_index_18.0-20.9.min.json",
+      "sizeBytes": 362689,
+      "sha256": "65058ba1b6211f9314c04d0db1b234a628585c81ee819018966e0d34cf99f87a"
+    },
+    {
+      "filename": "sdvx_level_pointer_index_17.0-20.9.json",
+      "sizeBytes": 326766,
+      "sha256": "be370400d4121b7bd633a1ed3058659e9bd6648e53bca34e4dd20d5810ac4529"
+    },
+    {
+      "filename": "sdvx_level_pointer_index_17.0-20.9.min.json",
+      "sizeBytes": 188816,
+      "sha256": "a5a7d00b3f835cd01c75328736bf613188db5eb7a8e240ab4eb85866631508ad"
+    },
+    {
+      "filename": "sdvx_level_pointer_index_18.0-20.9.json",
+      "sizeBytes": 179282,
+      "sha256": "77b805cb559d8253918f9fdf8d5b7dd892bb39d5c0fcdf7ea0d39d5d0c1ac8b3"
+    },
+    {
+      "filename": "sdvx_level_pointer_index_18.0-20.9.min.json",
+      "sizeBytes": 103632,
+      "sha256": "220f485c4082c00e56a13f8e2798a76cb61f9b9ec7236f9cbfd13fdb10b8471e"
+    },
+    {
+      "filename": "songsv1.3.6.json",
+      "sizeBytes": 9959091,
+      "sha256": "308fdfa679db85e86406b86e61bae331fde4fc881c760284755b9c64e77efd16"
+    },
+    {
+      "filename": "songsv1.3.6_lv17plus.json",
+      "sizeBytes": 5763496,
+      "sha256": "dd06189576d6a41ace22c7569a2adaa3fbd890eda480759779e5b50355e936cb"
+    },
+    {
+      "filename": "songsv1.3.6_lv17plus.min.json",
+      "sizeBytes": 4183160,
+      "sha256": "3c06054b44ad084f549ab614649d8738214dcbd9daedf42589ea7eb5ce24f6c3"
+    }
+  ]
+}
